@@ -10,9 +10,9 @@ This collection presents ideas for making AI systems more capable, efficient, re
 
 | Proposal | Focus |
 | --- | --- |
-| [01 — Human-Trained File Repair AI](proposals/01-human-trained-file-repair-ai.md) | Learn from authorized original and repaired files, expert demonstrations, and verified results. |
+| [01 — Human-Trained File Repair and Professional Software AI](proposals/01-human-trained-file-repair-ai.md) | Pay professionals for authorized screen-recorded work, original and final files, and verified demonstrations. |
 | [02 — AI-Developed Open-Source Professional Software](proposals/02-ai-developed-professional-software.md) | Build and improve professional, AI-accessible applications with experienced developers. |
-| [03 — Specialized AI Models for Professional Software](proposals/03-specialized-professional-ai-models.md) | Train practical domain expertise in CAD, documents, spreadsheets, audio, and other fields. |
+| [03 — Specialized AI Models for Professional Software](proposals/03-specialized-professional-ai-models.md) | Train practical expertise from paid expert demonstrations in CAD, video editing, SAP, documents, spreadsheets, audio, and other fields. |
 | [04 — AI Agents and Reusable Automation Workflows](proposals/04-ai-agents-and-reusable-automation.md) | Combine AI reasoning with efficient, validated, reusable automation. |
 
 ## Product feature proposals
