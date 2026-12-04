@@ -12,8 +12,8 @@ Instead of expecting one general model to rediscover every application workflow,
 
 ## Training method
 
-1. Collect authorized demonstrations from experienced practitioners.
-2. Record the task, input file, software version, actions, intermediate state, parameters, intended output, and verified result.
+1. Establish a paid, voluntary demonstration program: recruit professionals and compensate them for task-focused screen recordings of authorized work in CAD, engineering, video montage, SAP, office applications, and other specialized software. AI developers and model providers finance the collection. See [Human-Trained File Repair and Professional Software AI](01-human-trained-file-repair-ai.md) for the detailed contributor program.
+2. Record the task, screen session, input file, software version, actions, intermediate state, parameters, intended output, and verified result. Where authorized, synchronize screen video with application event logs and collect optional expert explanations. Use approved tasks or training environments rather than unrestricted recording of confidential work.
 3. Include successful solutions, unsuccessful attempts, and explanations of why alternative methods fail.
 4. Train models to diagnose problems, choose the correct operation, execute through a supported API or interface, and validate the native output.
 5. Evaluate generalization across software versions, unfamiliar files, languages, and alternative applications.
@@ -29,6 +29,10 @@ A general planning model decomposes the request and delegates domain work to a s
 - Excel: preserve formulas, references, units, data integrity, and charts.
 - Audio and images: measure restoration quality while preserving intended signal and detail.
 - PDF/OCR: improve readability while preserving original wording and layout.
+
+## Paid expert demonstrations as a scalable training source
+
+A model provider can commission sessions in areas where its AI performs poorly, compensating contributors per hour or task at transparent rates appropriate to their expertise. Professionals can demonstrate both ordinary end-to-end workflows and difficult problems. Training should combine the observed actions with native file structure and independently validated outcomes rather than assuming that a visually plausible screen recording is sufficient evidence of correctness. Contributors must control what is recorded and shared, and employer, client, or other rights-holder authorization is required when relevant. Recording sensitive credentials or confidential business data is excluded; enterprise workflows can instead use realistic synthetic datasets.
 
 ## Long-term vision
 
