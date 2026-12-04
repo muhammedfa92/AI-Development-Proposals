@@ -26,6 +26,20 @@ The training program should be designed to scale to many professionals and many 
 
 The proposal does not require continuous workplace surveillance. A contributor chooses what to record and share, and ordinary employer or client work is eligible only with the necessary authorization.
 
+### From learning through assistance to independently completing the whole task
+
+The proposed paid professional program should complement, not replace, other useful forms of learning. With explicit authorization for collection and training, ordinary AI-assisted interactions could provide valuable evidence: user feedback and corrections, screenshots of problems or interfaces, authorized interactions with software, original and revised files, and confirmation of whether a proposed solution actually worked. Before-and-after examples teach the intended transformation, while feedback helps distinguish acceptable results from mistakes. The proposal does not assume that any particular AI provider currently collects or trains on all these sources.
+
+These signals alone may be incomplete. A screenshot does not reveal the entire workflow; a successful output does not necessarily reveal how it was produced; and a sequence of instructions does not establish that the model can execute them reliably. Paid, expert-led demonstrations would fill this gap by covering complete professional tasks from the initial requirements and project setup to the final, validated deliverable.
+
+The aim is to move from an AI that tells a user which buttons to press to an AI that can operate authorized tools, plan the work, choose appropriate methods, execute the actions, detect and recover from errors, check the results, and deliver the complete native project or file. The user should not have to guide every intermediate action. Necessary permissions, meaningful uncertainties, and high-consequence decisions should still be escalated for human approval.
+
+For example, a mechanical engineer might demonstrate the entire process of converting a design brief into an editable CAD assembly: interpreting requirements, selecting reference geometry, creating constrained sketches and features, assembling components, checking clearances and dimensions, and producing technical drawings. A video editor might demonstrate an entire project from importing footage to assembling a timeline, synchronizing sound, correcting color, reviewing the edit, and exporting the finished video. An SAP expert could demonstrate an authorized end-to-end business process in a training environment, with validation at each stage.
+
+Models would learn from the combination of requirements, observed states, chosen actions, resulting state changes, expert corrections, and validated outputs. Training should include supervised practice and interactive exercises in isolated, authorized software environments, so models can learn to apply their knowledge to unfamiliar tasks rather than simply replay recorded workflows. Native APIs and deterministic automation should be preferred where appropriate; visual computer interaction remains useful when those interfaces are unavailable.
+
+Success should be measured by the quality and completeness of the final deliverable, preservation of editable file structure and original requirements, reliability on unseen tasks, recovery from unexpected errors, resource consumption, and the amount of human intervention required. A plausible explanation or a correct-looking screenshot is not enough. For safety-critical engineering, financial, or enterprise operations, independent checks and appropriate human authorization remain essential.
+
 ### Example applications
 
 - PDF and OCR: clean scan backgrounds, remove authorized unwanted marks, and preserve text, illustrations, and layout.
@@ -57,6 +71,6 @@ Start with a paid pilot involving skilled PDF/OCR users, CAD practitioners, and 
 
 ### Long-term vision
 
-Create a shared ecosystem of practical machine knowledge in which verified human solutions become reusable automated skills. AI should learn how to perform professional work efficiently, not simply describe how it could be done.
+Create a shared ecosystem of practical machine knowledge in which verified human solutions become reusable automated skills. AI should learn how to perform complete professional work efficiently and independently within authorized boundaries, not simply describe how it could be done. The goal is to deliver finished, verified work from a user's requirements, while minimizing unnecessary human intervention.
 
 This is a research and development proposal, not a claim that the system already exists or that the approach is wholly novel. Researchers, software developers, engineers, and domain experts are invited to discuss existing related work, contribute authorized examples, and build prototypes.
