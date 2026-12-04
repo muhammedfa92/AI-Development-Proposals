@@ -34,6 +34,12 @@ A general planning model decomposes the request and delegates domain work to a s
 
 A model provider can commission sessions in areas where its AI performs poorly, compensating contributors per hour or task at transparent rates appropriate to their expertise. Professionals can demonstrate both ordinary end-to-end workflows and difficult problems. Training should combine the observed actions with native file structure and independently validated outcomes rather than assuming that a visually plausible screen recording is sufficient evidence of correctness. Contributors must control what is recorded and shared, and employer, client, or other rights-holder authorization is required when relevant. Recording sensitive credentials or confidential business data is excluded; enterprise workflows can instead use realistic synthetic datasets.
 
+## From assistance to full-task execution
+
+Authorized user feedback, screenshots, software interactions, and before-and-after files are complementary learning signals. Paid professional demonstrations add the missing end-to-end action sequences: interpreting requirements, setting up a project, operating tools, correcting errors, validating the result, and delivering the finished work. Combine these signals with practice in controlled software environments to develop transferable skills rather than merely reproduce recorded clicks.
+
+The objective is to complete entire professional tasks with minimal unnecessary user intervention, not just recommend the next action. Evaluate complete native deliverables, correctness, adaptability to new tasks, and recovery from unexpected errors. Preserve user permissions and appropriate human review for consequential decisions. See [the full training proposal](01-human-trained-file-repair-ai.md) for the combined learning approach.
+
 ## Long-term vision
 
 Give AI the equivalent of practical professional training rather than relying solely on broad textual knowledge. Combine domain expertise with shared, verified solutions so users receive reliable finished work, not just instructions.
